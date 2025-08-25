@@ -1,0 +1,47 @@
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS files
+*.log
+*.temp
+*.tmp
+*.swp
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keystore files
+*.jks
+*.keystore
+
+# Gradle caches
+.gradle/
+!gradle-wrapper.jar
+
+# Android Crashlytics
+fabric.properties
+
+# Generated files
+captures/
+output.json
+
+# APKs
+*.apk
+*.ap_
+*.aab
+
+# NDK
+obj/
+*.so
+
+# Misc
+.DS_Store
+Thumbs.db
